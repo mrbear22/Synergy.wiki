@@ -2,5 +2,5 @@ Welcome to the Synergy wiki!
 
 # Permissions
 
-synergy.reload
-synergy.adminchat
+* synergy.reload
+* synergy.adminchat
