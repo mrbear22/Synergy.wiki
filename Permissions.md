@@ -4,3 +4,4 @@ Welcome to the Synergy wiki!
 
 * synergy.reload
 * synergy.adminchat
+* synergy.vote
