@@ -3,6 +3,7 @@ Welcome to the Synergy wiki!
 # Permissions
 
 * synergy.reload
-* synergy.adminchat
+* synergy.chat.admin
+* synergy.chat.color
 * synergy.vote
 * synergy.discord
