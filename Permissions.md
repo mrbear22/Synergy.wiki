@@ -5,7 +5,6 @@ Welcome to the Synergy wiki!
 * synergy.reload
 * synergy.chat
 * synergy.chat.admin
-* synergy.chat.color
 * synergy.chatfilter
 * synergy.colors
 * synergy.emojis
